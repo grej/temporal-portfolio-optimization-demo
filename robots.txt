@@ -1,2 +1,5 @@
 User-agent: *
 Disallow: /
+Allow: /temporal-portfolio-optimization-demo/stories/friday-harvest/
+Allow: /stories/friday-harvest/
+Sitemap: https://grej.github.io/temporal-portfolio-optimization-demo/sitemap.xml

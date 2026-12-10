@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3eb">
+  <title>The Friday harvest decision | A winery procurement case study | HMG-Opt</title>
+  <meta name="description" content="Should a winery buy a tank, rent a press crew, or reserve custom crush capacity? Follow a Friday purchase decision through delay risk, simulated harvests and the cost of keeping a promise.">
+  <link rel="canonical" href="https://grej.github.io/temporal-portfolio-optimization-demo/stories/friday-harvest/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Friday harvest decision">
+  <meta property="og:description" content="Ninety tons of grapes are coming. Follow one winery’s decision to buy equipment, rent a crew, or book space next door.">
+  <meta property="og:url" content="https://grej.github.io/temporal-portfolio-optimization-demo/stories/friday-harvest/">
+  <meta property="og:image" content="https://grej.github.io/temporal-portfolio-optimization-demo/stories/friday-harvest/vineyard.jpg">
+  <meta property="og:image:alt" content="A cypress-lined road through a California vineyard">
+  <link rel="icon" href="../../mark.svg">
+  <link rel="stylesheet" href="reader.css">
+  <script type="module" src="../../harvest-reader.mjs"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "The Friday harvest decision",
+    "description": "An illustrative winery procurement case study on buying equipment, renting a crew and reserving custom crush capacity under installation uncertainty.",
+    "inLanguage": "en",
+    "author": { "@type": "Organization", "name": "HMG-Opt" },
+    "mainEntityOfPage": "https://grej.github.io/temporal-portfolio-optimization-demo/stories/friday-harvest/",
+    "image": "https://grej.github.io/temporal-portfolio-optimization-demo/stories/friday-harvest/vineyard.jpg",
+    "citation": "https://rdwinery.com/pages/napa-custom-crush-and-custom-bottling-services"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#background">Skip to the case</a>
+  <header class="masthead"><a href="../../" class="brand"><img src="../../mark.svg" alt="" width="26" height="26"> HMG-Opt</a><a href="../../?portfolio=harvest-2027&amp;guide=friday-decision&amp;step=2">Explore on your own <span aria-hidden="true">→</span></a></header>
+  <main>
+    <article aria-labelledby="story-title">
+      <header class="cover">
+        <div class="cover-type"><p class="eyebrow">Winery procurement · Guided story</p>
+          <h1 id="story-title">The Friday <br>harvest decision</h1>
+          <p class="deck">Ninety tons of grapes are coming. You’ve promised to process seventy-five. By Friday at five, the winery next door needs an answer.</p>
+          <a href="#background" class="start">Scroll through the decision <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="cover-image"><img src="vineyard.jpg" width="920" height="614" fetchpriority="high" alt="A road lined with cypress trees descends through California vineyards toward the hills."><figcaption>California vineyards · <a href="https://www.loc.gov/item/2013632186/">Carol M. Highsmith, Library of Congress</a></figcaption></figure>
+      </header>
+      <section id="background" class="background">
+        <div><p class="eyebrow">The real-world setting</p><h2>Where does the fruit go when the cellar isn’t ready?</h2></div>
+        <div><p>In Napa, RD Winery has crushed grapes for producers waiting for their own facilities to be rebuilt. It advises winemakers to reserve space even while they are still securing fruit contracts. Booking a place to process the grapes can be a decision that comes before knowing exactly what will arrive. <a href="https://rdwinery.com/pages/napa-custom-crush-and-custom-bottling-services">RD Winery’s custom crush account</a></p>
+        <p>Take the cellar manager’s seat in an illustrative harvest. The winery, prices, deadline and delay odds below are teaching assumptions. You have two weeks before the grapes arrive, $20,000 to spend, and a neighbor who can hold a slot until Friday.</p></div>
+      </section>
+      <nav class="contents" aria-label="Story chapters">
+        <a href="#promise">The promise</a><a href="#order">The order</a><a href="#delay">The delay</a><a href="#call">Friday’s call</a><a href="#misses">The misses</a><a href="#choice">Your decision</a>
+      </nav>
+      <div class="reader">
+        <div class="chapters">
+          <section id="promise" data-chapter>
+            <p class="eyebrow"><a href="#promise" aria-label="Link to this chapter, The promise">The promise</a></p><h2>Count what can get through the cellar.</h2>
+            <p>Your tanks can hold 50 tons and your press can handle 60. Once the tanks are full, the press has nowhere to send the next load. Today you can process just 50 of the 90 tons coming in Week 4.</p>
+            <p>Your customer is counting on 75. That leaves 25 tons to find before the first truck arrives.</p>
+          </section>
+          <section id="order" data-chapter>
+            <p class="eyebrow"><a href="#order" aria-label="Link to this chapter, The order">The order</a></p><h2>A tank needs a crew.</h2>
+            <p>A $12,000 tank lifts storage to 80 tons. On its own, it gets only 60 through the cellar. Spend the other $8,000 on a rental press and crew, and you can process 80 if the tank is ready.</p>
+            <p>You put the chance of a late installation at one in ten. Even allowing for the bad harvest, the pair averages 77 tons. That’s two more than the neighbor can guarantee.</p>
+          </section>
+          <section id="delay" data-chapter>
+            <p class="eyebrow"><a href="#delay" aria-label="Link to this chapter, The delay">The delay</a></p><h2>The installer revises the odds.</h2>
+            <p>Now there’s a one-in-five chance the tank misses harvest. You still owe the full equipment bill if it arrives late. Expected throughput drops to 74 tons.</p>
+            <p>The neighbor offers 25 tons of complete processing for $12,000. Add your existing 50, and you can keep the promise. The order flips when the chance of delay reaches one in six.</p>
+            <a class="try" href="../../?portfolio=harvest-2027&amp;guide=friday-decision&amp;step=3">Try the delay slider <span aria-hidden="true">↗</span></a>
+          </section>
+          <section id="call" data-chapter>
+            <p class="eyebrow"><a href="#call" aria-label="Link to this chapter, Friday’s call">Friday’s call</a></p><h2>Ask for a written slot.</h2>
+            <p>Both offers hold until Friday at five. You expect a written installation slot six times in ten. With one in hand, the modeled chance of delay falls to 10%. With no written slot, it rises to 30%.</p>
+            <p>Give the shift lead two instructions. If the slot is confirmed in writing, buy the tank and rent the crew. If the answer is verbal, late or missing, book next door before the offer expires.</p>
+          </section>
+          <section id="misses" data-chapter>
+            <p class="eyebrow"><a href="#misses" aria-label="Link to this chapter, The misses">The misses</a></p><h2>Look at the harvests that went wrong.</h2>
+            <p>Play the Friday instructions through 10,000 simulated harvests. In 580 of them, the installer confirmed in writing and still ran late. The cellar could take only 50 tons. That is what a broken promise looks like here.</p>
+            <p>The model gives the Friday plan a 94% chance of meeting the promise and 76.2 expected tons. The simulation shows how often each outcome occurred in one repeatable run.</p>
+            <a class="try" href="../../?portfolio=harvest-2027&amp;guide=friday-decision&amp;step=5">Inspect a simulated harvest <span aria-hidden="true">↗</span></a>
+          </section>
+          <section id="choice" data-chapter>
+            <p class="eyebrow"><a href="#choice" aria-label="Link to this chapter, Your decision">Your decision</a></p><h2>How firm is that promise?</h2>
+            <p>If missing the target in six harvests out of a hundred is acceptable, use the Friday call. If the customer needs at least 95% reliability, reserve next door whatever the installer says. Under the case assumptions, the reservation delivers 75 tons every time.</p>
+            <p>That extra 1.2 tons on average from waiting comes with a real choice about whom you can afford to disappoint.</p>
+            <a class="try" href="../../?portfolio=harvest-2027&amp;guide=friday-decision&amp;step=5&amp;frontier=promise">Change the reliability requirement <span aria-hidden="true">↗</span></a>
+          </section>
+        </div>
+        <aside class="stage" aria-label="Analysis for the current chapter" hidden>
+          <div class="stage-head"><span>Harvest analysis</span><span id="scene-name"></span></div>
+          <div id="scene"></div>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer><a href="#story-title">Back to the beginning ↑</a><a href="../../?portfolio=harvest-2027&amp;guide=friday-decision&amp;step=2">Open the interactive explorer →</a></footer>
+</body>
+</html>
