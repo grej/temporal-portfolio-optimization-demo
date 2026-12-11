@@ -3,11 +3,20 @@
 <body>
 <svg class="paint-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><linearGradient id="investment-funnel-fill"><stop class="funnel-from" offset="0"/><stop class="funnel-to" offset="1"/></linearGradient></defs></svg>
 <a class="skip" href="#main">Skip to workspace</a>
-<aside><div class="brand"><img src="./mark.svg" alt=""><span title="Hybrid Multi-Goal Optimizer">HMG-Opt</span></div><p class="side-caption">Hybrid Multi-Goal Optimizer</p>
-<nav aria-label="Workspace"><button data-view="overview"><span aria-hidden="true">▦</span>Overview</button><button data-view="investments"><span aria-hidden="true">▤</span>Investments</button><button data-view="resources"><span aria-hidden="true">▥</span>Resource capacity</button><button data-view="scenarios"><span aria-hidden="true">⌁</span>Scenario lab</button><button data-view="guides"><span aria-hidden="true">▷</span>Walkthroughs</button><button data-view="data"><span aria-hidden="true">⇄</span>Data &amp; agents</button></nav>
-<div class="side-foot"><span class="live-dot"></span><div>Local workspace<small id="save-status" role="status" data-status="idle">Saved in this browser</small></div></div></aside>
-<div class="workspace"><header class="topbar"><div class="crumb">Workspace <span>/</span> <b id="crumb">Overview</b></div><div class="topbar-tools"><label class="picker theme-picker"><span>Theme</span><select id="theme" aria-label="Color theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label><label class="picker"><span>Portfolio</span><select id="portfolio" aria-label="Select portfolio"></select></label></div></header>
+<aside>
+  <div class="brand"><img src="./mark.svg" alt=""><span title="Hybrid Multi-Goal Optimizer">HMG-Opt</span></div>
+  <section class="workspace-navigation"><h2 class="nav-heading">Workspace</h2>
+    <nav aria-label="Workspace"><button data-view="examples"><span aria-hidden="true">▧</span>Example library</button><button data-action="new-portfolio"><span aria-hidden="true">＋</span>Create portfolio</button></nav>
+  </section>
+  <section class="portfolio-navigation">
+    <label class="nav-heading" for="portfolio">Selected portfolio</label>
+    <select id="portfolio" aria-label="Select portfolio"></select>
+    <nav aria-label="Selected portfolio"><button data-view="overview"><span aria-hidden="true">▦</span>Overview</button><button data-view="setup"><span aria-hidden="true">◇</span>Portfolio setup</button><button data-view="investments"><span aria-hidden="true">▤</span>Investments</button><button data-view="resources"><span aria-hidden="true">▥</span>Resource capacity</button><button data-view="scenarios"><span aria-hidden="true">⌁</span>Scenario lab</button><button data-view="guides"><span aria-hidden="true">▷</span>Walkthroughs</button><button data-view="data"><span aria-hidden="true">⇄</span>Data &amp; agents</button></nav>
+  </section>
+  <div class="side-foot"><span class="live-dot"></span><div>Local workspace<small id="save-status" role="status" data-status="idle">Saved in this browser</small></div></div>
+</aside>
+<div class="workspace"><header class="topbar"><div class="crumb"><strong id="scope-name">Workspace</strong><span aria-hidden="true">/</span><b id="crumb">Overview</b></div><div class="topbar-tools"><label class="picker theme-picker"><span>Theme</span><select id="theme" aria-label="Color theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label></div></header>
 <main id="main" tabindex="-1"><div id="hero"></div><div id="guide-panel"></div><div id="notices" aria-live="polite"></div><div id="content"></div></main>
-<footer class="story-foot"><a href="./stories/friday-harvest/">Decision story · The Friday harvest</a></footer></div>
+<noscript><footer class="story-foot"><a href="./stories/friday-harvest/">Decision story · The Friday harvest</a></footer></noscript></div>
 <dialog id="panel"><div class="dialog-head"><h2 id="panel-title"></h2><button id="close" class="icon" aria-label="Close dialog">×</button></div><div id="panel-body"></div></dialog>
 <div id="toast" role="status"></div><noscript>This planner requires JavaScript.</noscript></body></html>

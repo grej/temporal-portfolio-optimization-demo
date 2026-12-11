@@ -1,0 +1,137 @@
+{
+  "id": "dispatch-setup",
+  "name": "Dispatch cutover",
+  "periods": [
+    "April",
+    "May",
+    "June",
+    "July"
+  ],
+  "resources": [
+    {
+      "id": "lead",
+      "name": "Shift lead",
+      "unit": "shifts",
+      "capacity": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "service",
+      "name": "Dispatch service",
+      "rule": "mean"
+    },
+    {
+      "id": "ready",
+      "parentId": "service",
+      "name": "Cutover readiness",
+      "baseline": 10
+    },
+    {
+      "id": "time",
+      "parentId": "service",
+      "name": "Response time",
+      "native": {
+        "unit": "minutes",
+        "baseline": 30,
+        "aggregation": "mean",
+        "curve": [
+          {
+            "raw": 10,
+            "score": 100
+          },
+          {
+            "raw": 30,
+            "score": 50
+          },
+          {
+            "raw": 60,
+            "score": 0
+          }
+        ]
+      },
+      "evidenceId": "logs"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "logs",
+      "label": "Dispatch pilot logs",
+      "quote": "Illustrative pilot records of turnaround times."
+    }
+  ],
+  "investmentGroups": [
+    {
+      "id": "ops",
+      "name": "Operations"
+    },
+    {
+      "id": "launch",
+      "name": "Launch work",
+      "parentId": "ops"
+    }
+  ],
+  "investments": [
+    {
+      "id": "install",
+      "name": "Install terminal",
+      "duration": 1,
+      "groupId": "launch",
+      "loads": [
+        {
+          "resourceId": "lead",
+          "values": [
+            1
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "capabilityId": "ready",
+          "gain": 5
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "name": "Train shift leads",
+      "duration": 1,
+      "groupId": "launch",
+      "loads": [
+        {
+          "resourceId": "lead",
+          "values": [
+            1
+          ]
+        }
+      ],
+      "effects": [],
+      "requires": [
+        "install"
+      ]
+    }
+  ],
+  "baselineStarts": {},
+  "capabilityIncrements": [
+    {
+      "id": "launch-service",
+      "name": "Live dispatch",
+      "investmentIds": [
+        "install",
+        "train"
+      ],
+      "effects": [
+        {
+          "capabilityId": "ready",
+          "gain": 45
+        }
+      ]
+    }
+  ],
+  "description": "A dispatch team has one shift lead available each month. A terminal gives a small benefit on its own. Training the team to use it unlocks the full service."
+}
